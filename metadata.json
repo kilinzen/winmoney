@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 數據獵手",
+  "description": "即時虛擬貨幣市場追蹤、異常訊號警示與 AI 智慧盤勢預測決策分析工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
